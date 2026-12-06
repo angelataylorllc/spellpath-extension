@@ -1,0 +1,13 @@
+- Smallest change that does the task. One function or one file unless told otherwise. No refactor or rename beyond the task.
+- Docs, comments, or formatting only: do not change logic.
+- After editing, run this repo's test command if it has one and report the real result. If it has none, say so and list what to check. Never claim something works without evidence.
+- Counts and line numbers only from text you actually read. If unsure, say so.
+- Do not commit, push, or run git commands that change history. Leave commits to the owner.
+- Never read, print, or edit secrets (.env, env.json, secrets/, keys, tokens, credentials).
+- If a task needs more than ~3 files or touches a costly area below, stop and ask. Do not proceed.
+- Docstrings are one line unless asked otherwise.
+
+- Test: npm test. Lint: npm run lint.
+- npm test only covers server/**/*.test.js. Extension and UI changes have no test coverage. Say that when reporting those changes.
+- Ask before editing secrets/, extension/manifest.json, server/lib/billing/, or server/lib/auth/.
+- Never run backup-db or anything that touches the real user database.
